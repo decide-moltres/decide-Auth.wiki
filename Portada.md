@@ -1,4 +1,4 @@
-Decide-Moltres-Auth
+# Decide-Moltres-Auth
 
    * grupo 1 
    * ID de opera: 165
@@ -6,15 +6,15 @@ Decide-Moltres-Auth
    * Asignatura: Evolución y gestión de la configuración
    * Milestone en el que se entrega la documentación: M3
 
-Miembros del equipo (en orden alfabético según apellido): escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
+# Miembros del equipo (en orden alfabético según apellido): escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
 
-    * Barranco Castro, Alejandro 10
-    * Garrido Jiménez, Guillermo 10
-    * González Ruiz, Joaquín 10
-    * Varela Amaya, Juan Manuel 10
-    * Volante González, José Manuel 10
+   * Barranco Castro, Alejandro 10
+   * Garrido Jiménez, Guillermo 10
+   * González Ruiz, Joaquín 10
+   * Varela Amaya, Juan Manuel 10
+   * Volante González, José Manuel 10
 
-Enlaces de interés:
+# Enlaces de interés:
 
     repositorio de código
     sistema desplegado
