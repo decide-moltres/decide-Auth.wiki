@@ -17,8 +17,12 @@
 # Enlaces de interés:
 
     Repositorio de código: https://github.com/decide-moltres/decide-Auth
+
     sistema desplegado : https://authmoltres.herokuapp.com/authentication/
+
     (Por limitaciones de las APIS, el login con redes sociales no funciona en este despliegue, solo funciona el sistema 
     desplegado con el resto de módulos.)
+
     Repositorio compartido con el resto de módulos: https://github.com/decide-moltres/decide
+
     Sistema desplegado con el resto de módulos: https://egc-decide-moltres.herokuapp.com/authentication/
