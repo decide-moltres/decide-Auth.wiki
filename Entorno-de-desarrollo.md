@@ -17,8 +17,15 @@ Las dependecias del código vienen definidas en el archivo [requierements.txt](h
 Una vez nos encontremos en el sistema operativo preferido abrimos Bash for Windows en el caso que usemos Windows 10 y la terminal de Linux si usamos Ubuntu. Para instalar el sistema se seguirán los siguientes pasos:
 
 ### 1. Creación de un espació virtual
+
 ### 2. Creación del repositorio en local
 ### 3. Creación de la base de datos
+sudo -u postgres -h localhost psql -c "create user decide with password 'decide'"
+sudo -u postgres -h localhost psql -c "ALTER USER decide CREATEDB"
+sudo -u postgres -h localhost psql -c "DROP DATABASE IF EXISTS decide"
+sudo -u postgres -h localhost psql -c "create database decide owner 'decide'"
+~/decide-Auth/decide/manage.py makemigrations
+~/decide-Auth/decide/manage.py migrate
 ### 4. Creación de un super usuario
 ### 5. Lanzar servidor
 
