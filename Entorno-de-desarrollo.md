@@ -19,11 +19,15 @@ Una vez nos encontremos en el sistema operativo preferido abrimos Bash for Windo
 ### 1. Creación de un espació virtual
 
 ### 2. Creación del repositorio en local
+
 ### 3. Creación de la base de datos
 *  sudo -u postgres -h localhost psql -c "create user decide with password 'decide'"
  *  sudo -u postgres -h localhost psql -c "ALTER USER decide CREATEDB"
  *  sudo -u postgres -h localhost psql -c "DROP DATABASE IF EXISTS decide"
  *  sudo -u postgres -h localhost psql -c "create database decide owner 'decide'"
+
+Dentro de la carpeta decide-Auth hacemos 
+* pip3 install -r ~/decide-repo/requirements.txt
 
 Dentro de la carpeta de decide hacemos
  * python3 ./manage.py makemigrations
