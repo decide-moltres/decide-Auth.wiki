@@ -3,7 +3,7 @@ Tras discutir internamente mediante una reunión o por bien por mensajería medi
 
 ### Plantilla a seguir 
 Cualquier incidencia creada deberá tener al miembro asociado el cual trabaje sobre ella, los tags que la describen.
-Los tags serán los propios que ofrece Github y se clasificán según:
+Los tags serán los propios ofrecidos por Github y se clasificán según:
 1. Type
 * Feature
 * Bug
