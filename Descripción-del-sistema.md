@@ -50,3 +50,31 @@ Se ha creado una vista que permite al usaurio cambiar los datos de su perfil, co
 
 Se ha creado una cabecera para la aplicación que te lleva al resto de vistas creadas por auth y te muestra el nombre de usuario con el que has iniciado sesión.
 
+### 7. Internacionalización de nuestras vistas en inglés y español
+
+Hemos traducido nuestras vistas al inglés o español mediante la librería "i18n". La web aparece en inglés o español según el lenguaje del navegador.
+
+### 8. Aplicar **CSS y Bootstrap** a nuestras vistas
+
+Hemos aplicado Css y Bootstrap a nuestras vistas para darles un acabado más elegante.
+
+### 9. Permitir iniciar sesión mediante **correo electrónico** en lugar de nombre de usuario.
+
+Al introducir el correo electrónico como datos del usuario, hemos permitido también que un usuario pueda hacer login con su correo electrónico en lugar de su nombre de usuario.
+
+### 10. Permitir iniciar sesión mediante redes sociales: Github, Telegram, Google, Box, Reddit y Facebook.
+
+Mediante la librería social Django, hemos permitido que se puedan registrar nuevos usuarios o hacer login mediante redes sociales.
+
+### 11. Configurar un bot en telegram para el inicio de sesión.
+
+Además de lo anterior, creamos y configuramos un bot en telegram para poder hacer login con esta aplicación. 
+Es necesario dar tu número de teléfono para este login, pues se recibirá una confirmación a traves de la app que deberá ser aceptada.
+
+### 12. No permitir que un usuario pueda registrarse varias veces con diferentes redes sociales.
+
+Cuando un usuario hace login con una red social, si el correo electrónico con el que se ha registrado en esa red social coincide con el de un usuario ya registrado, se detectará y no creará un nuevo usuario, en su lugar accederá a la cuenta registrada con ese correo electrónico.
+
+### 13. Se ha introducido un captcha que hay que rellenar para poder registrarse.
+
+Al registrar un nuevo usuario mediante el formulario de django, hemos puesto un captcha que hay que completar para poder completar el registro, si se falla el captcha, no se completa el registro.
