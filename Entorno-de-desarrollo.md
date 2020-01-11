@@ -14,6 +14,11 @@
 
 Las dependecias del código vienen definidas en el archivo [requierements.txt](https://github.com/decide-moltres/decide-Auth/blob/master/requirements.txt) del proyecto.
 ## Instalación del sistema
-Para instalar el sistema se seguirán los siguientes pasos:
+Una vez nos encontremos en el sistema operativo preferido abrimos Bash for Windows en el caso que usemos Windows 10 y la terminal de Linux si usamos Ubuntu. Para instalar el sistema se seguirán los siguientes pasos:
 
+### 1. Creación de un espació virtual
+### 2. Creación del repositorio en local
+### 3. Creación de la base de datos
+### 4. Creación de un super usuario
+### 5. Lanzar servidor
 
