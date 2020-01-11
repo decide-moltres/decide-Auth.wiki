@@ -1,4 +1,4 @@
-#Resumen
+
 Como parte de la evaluación del curso Evolución y Gestión de la Configuración del curso escolar 2019/2020 del grado Ingeniería Informática de Software ofrecido por la Universidad de Sevilla e impartida por Don Prof. Dr. David Benavides Cuevas se ha desarrollado un proyecto de software. 
 
 El proyecto está programado mediante el framework de Python Django, se trata de un sistema de votación electrónico desarrollado por la empresa wadobo. Así mismo, el proyecto está dividido en varios módulos de desarrollo desde los cuales se deben implementar algunos cambios sobre el proyecto base.
