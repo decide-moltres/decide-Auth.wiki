@@ -23,4 +23,30 @@ A continuación enumeraremos los cambios que hemos ido haciendo en el proyecto:
 11. Configurar un bot en telegram para el inicio de sesión.
 12. No permitir que un usuario pueda registrarse varias veces con diferentes redes sociales.
 13. Se ha introducido un captcha que hay que rellenar para poder registrarse.
-14. 
+
+# Explicación de los cambios
+
+### 1. Creación del modelo **"UserProfile"**:
+
+Votación nos solicitó que creasemos el modelo UserProfile, este está relacionado con el modelo del usuario y contiene información extra como el sexo, si pertenece a un partido político, la posición que ocupa dentro de este, a que región pertenece...
+
+### 2. Creación de una vista de inicio.
+
+Se ha creado una vista que le de la bienvenida al usuario nada más entrar en la página.
+
+### 3. Creación de una vista de inicio de sesión.
+
+Se ha creado una vista que te permite acceder a diferentes formas de inicio de sesión dentro de la aplicación.
+
+### 4. Creación de una vista para cambiar la contraseña de un usuario.
+
+Se ha creado una vista que te permite cambiar tu propia contraseña, esta vista es útil cuando te registras con redes sociales, pues al registrarte de esta forma, tu contraseña es un token que el usuario no conoce, y la única forma de volver a iniciar sesión es mediante una red social que comparta el mismo correo.
+
+### 5. Creación de una vista para cambiar los datos del perfil de un usuario
+
+Se ha creado una vista que permite al usaurio cambiar los datos de su perfil, como su nombre de usuario o el correo electrónico.
+
+### 6. Creación de una cabecera para la aplicación.
+
+Se ha creado una cabecera para la aplicación que te lleva al resto de vistas creadas por auth y te muestra el nombre de usuario con el que has iniciado sesión.
+
