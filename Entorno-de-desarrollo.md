@@ -11,6 +11,7 @@
 * Visual Studio Code 1.41.1
 
 Las dependecias del código vienen definidas en el archivo [requierements.txt](https://github.com/decide-moltres/decide-Auth/blob/master/requirements.txt) del proyecto.
+## Instalación del sistema
 
 Para instalar el sistema se seguirán los siguientes pasos:
 
