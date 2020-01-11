@@ -3,6 +3,13 @@ Tras discutir internamente mediante una reunión o por bien por mensajería medi
 
 ### Plantilla a seguir 
 Cualquier incidencia creada deberá tener al miembro asociado el cual trabaje sobre ella, los tags que la describen.
-Los tags serán los propios que ofrece Github. 
-
+Los tags serán los propios que ofrece Github y se clasificán según:
+1. Type
+1.1 Feature
+1.2 Bug
+1.3 Test
+2. Preference 
+2.1 Low Preference
+2.2 Medium Preference
+2.3 High Preference
 ## Incidencias externas 
