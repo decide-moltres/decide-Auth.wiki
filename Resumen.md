@@ -10,7 +10,7 @@ Desde el módulo de autentificación nos hemos encargado de realizar los cambios
 Junto a todo esto, hemos usado codacy para revisar la calidad del código, travis para lanzar builds y probar nuestra aplicación con cada commit, y finalmente Heroku para desplegar en la nube nuestro proyecto.
 
 
-# **Integración con otros equipos**
+## **Integración con otros equipos**
 
 https://github.com/decide-moltres/decide-votacion – Nos integramos con votación al trabajar usando sus cambios recientes en un repositorio compartido, además, nos pidieron hacer unas modificaciones al modelo del usuario para poder realizar votaciones más complejas.
 
