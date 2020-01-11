@@ -17,7 +17,10 @@ Las dependecias del código vienen definidas en el archivo [requierements.txt](h
 Una vez nos encontremos en el sistema operativo preferido abrimos Bash for Windows en el caso que usemos Windows 10 y la terminal de Linux si usamos Ubuntu. Para instalar el sistema se seguirán los siguientes pasos:
 
 ### 1. Creación de un espació virtual
-
+* apt install python3 python3-pip postgresql -y
+* pip3 install virtualenv
+* virtualenv myenv
+* source myenv/bin/actívate
 ### 2. Creación del repositorio en local
 * mkdir ~/decide-Auth
 * cd ~/decide-Auth
@@ -27,6 +30,9 @@ Una vez nos encontremos en el sistema operativo preferido abrimos Bash for Windo
  *  sudo -u postgres -h localhost psql -c "ALTER USER decide CREATEDB"
  *  sudo -u postgres -h localhost psql -c "DROP DATABASE IF EXISTS decide"
  *  sudo -u postgres -h localhost psql -c "create database decide owner 'decide'"
+
+En el caso se no se nos iniciase directamente la base de datos debemos ejecutar lo siguiente:
+* sudo apt-get install postgresql
 
 Dentro de la carpeta decide-Auth hacemos 
 * pip3 install -r ~/decide-repo/requirements.txt
