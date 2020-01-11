@@ -1,1 +1,2 @@
-test
+# Incidencias internas
+# Incidencias externas
