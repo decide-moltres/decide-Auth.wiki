@@ -24,7 +24,7 @@ Una vez nos encontremos en el sistema operativo preferido abrimos Bash for Windo
  *  sudo -u postgres -h localhost psql -c "ALTER USER decide CREATEDB"
  *  sudo -u postgres -h localhost psql -c "DROP DATABASE IF EXISTS decide"
  *  sudo -u postgres -h localhost psql -c "create database decide owner 'decide'"
- Dentro de la carpeta de decide hacemos
+Dentro de la carpeta de decide hacemos
  * python3 ./manage.py makemigrations
  * python3 ./manage.py migrate
 ### 4. Creación de un super usuario
