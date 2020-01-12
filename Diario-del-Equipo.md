@@ -88,10 +88,10 @@ Crai Antonio de Ulloa, Sala 21
 * Volante González, José Manuel
 
 ### Conclusiones
-El proyecto está casí acabado, se terminará durante el curso del fin de semana.
-
+El proyecto está casí acabado, se terminará durante el fin de semana.
 
 ## Reunión virtual día 
+
 
 ## Reunión virtual día 
 
