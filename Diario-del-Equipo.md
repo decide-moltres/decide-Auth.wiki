@@ -16,6 +16,14 @@
 
 # Resumen de total de reuniones empleadas en el equipo
 
+## Tutoria jueves 17 de octubre de 2019 13:00
+
+## Reunión antes del M1
+
+## Reunión antes del M2
+
+## Reunión antes del M3
+
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 
 
