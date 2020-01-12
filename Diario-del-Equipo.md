@@ -24,8 +24,13 @@
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 
-## Tutoria jueves 17 de octubre de 2019 13:00
-
+## Tutoria jueves 
+### Día
+17 de octubre 
+### Participantes
+* Garrido Jimenenéz, Guillermo
+* Varela Amaya, Juan Manuel
+* José Ángel Galindo Duarte
 ## Reunión antes del M1 
 ### Día 
 18 de octubre 
