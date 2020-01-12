@@ -26,11 +26,35 @@
 
 ## Tutoria jueves 17 de octubre de 2019 13:00
 
-## Reunión antes del M1
+## Reunión antes del M1 
+### Día 
+18 de octubre 
+### Participantes
+* Barranco Castro, Alejandro (Project Manager)
+* Garrido Jimenenéz, Guillermo
+* González Ruiz, Joaquín
+* Varela Amaya, Juan Manuel
+* Volante González, José Manuel
 
-## Reunión antes del M2
+## Reunión antes del M2 17 de diciembre
+### Día 
+18 de octubre 
+### Participantes
+* Barranco Castro, Alejandro (Project Manager)
+* Garrido Jimenenéz, Guillermo
+* González Ruiz, Joaquín
+* Varela Amaya, Juan Manuel
+* Volante González, José Manuel
 
 ## Reunión antes del M3
+### Día 
+18 de octubre 
+### Participantes
+* Barranco Castro, Alejandro (Project Manager)
+* Garrido Jimenenéz, Guillermo
+* González Ruiz, Joaquín
+* Varela Amaya, Juan Manuel
+* Volante González, José Manuel
 
 ## Reunión virtual día 
 
