@@ -54,6 +54,7 @@ Crai Antonio de Ulloa, Sala 21
 * Volante González, José Manuel
 
 ### Conclusiones
+El equipo tienen todo preparado para presentarse al M1, aún así falta rellenar el formulario necesario.
 
 ## Reunión antes del M2
 ### Día 
@@ -70,6 +71,7 @@ Crai Antonio de Ulloa, Sala 21
 * Volante González, José Manuel
 
 ### Conclusiones
+El proyecto no tiene grandes avances.
 
 ## Reunión antes del M3
 ### Día 
@@ -86,6 +88,8 @@ Crai Antonio de Ulloa, Sala 21
 * Volante González, José Manuel
 
 ### Conclusiones
+El proyecto está casí acabado, se terminará durante el curso del fin de semana.
+
 
 ## Reunión virtual día 
 
