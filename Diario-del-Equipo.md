@@ -120,7 +120,7 @@ Canal Discord
 * Varela Amaya, Juan Manuel
 * Volante González, José Manuel
 ### Conclusiones
-Se implementan más redes sociales.
+Se implementan las funciones de registro mediante un formulario de Django.
 
 ## Reunión virtual día 
 ### Día 
@@ -136,7 +136,7 @@ Canal Discord
 * Varela Amaya, Juan Manuel
 * Volante González, José Manuel
 ### Conclusiones
-Se implementan las funciones de registro mediante un formulario de Django.
+Se implementan aún más redes sociales.
 
 ## Reunión virtual día 
 ### Día 
