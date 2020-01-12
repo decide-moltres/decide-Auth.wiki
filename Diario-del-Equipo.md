@@ -94,7 +94,7 @@ El proyecto está casí acabado, se terminará durante el fin de semana.
 ### Día 
 26 de diciembre
 ### Hora
-12:30
+11:00
 ### Lugar
 Canal Discord
 ### Participantes
@@ -109,7 +109,7 @@ Canal Discord
 ### Día 
 29 de diciembre
 ### Hora
-12:30
+11:30
 ### Lugar
 Canal Discord
 ### Participantes
@@ -124,7 +124,7 @@ Canal Discord
 ### Día 
 2 de enero
 ### Hora
-12:30
+10:30
 ### Lugar
 Canal Discord
 ### Participantes
@@ -139,7 +139,7 @@ Canal Discord
 ### Día 
 11 de enero
 ### Hora
-12:30
+12:00
 ### Lugar
 Canal Discord
 ### Participantes
@@ -154,7 +154,7 @@ Canal Discord
 ### Día 
 12 de enero
 ### Hora
-12:30
+16:00
 ### Lugar
 Canal Discord
 ### Participantes
