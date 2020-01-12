@@ -32,3 +32,12 @@
 
 ## Reunión antes del M3
 
+## Reunión virtual día 
+
+## Reunión virtual día 
+
+## Reunión virtual día 
+
+## Reunión virtual día 
+
+## Reunión virtual día 
