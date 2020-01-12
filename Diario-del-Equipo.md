@@ -32,7 +32,7 @@
 * Varela Amaya, Juan Manuel
 * José Ángel Galindo Duarte
 
-###Conclusiones
+### Conclusiones
 
 ## Reunión antes del M1 
 ### Día 
@@ -44,7 +44,7 @@
 * Varela Amaya, Juan Manuel
 * Volante González, José Manuel
 
-###Conclusiones
+### Conclusiones
 
 ## Reunión antes del M2
 ### Día 
@@ -56,7 +56,7 @@
 * Varela Amaya, Juan Manuel
 * Volante González, José Manuel
 
-###Conclusiones
+### Conclusiones
 
 ## Reunión antes del M3
 ### Día 
@@ -68,7 +68,7 @@
 * Varela Amaya, Juan Manuel
 * Volante González, José Manuel
 
-###Conclusiones
+### Conclusiones
 
 ## Reunión virtual día 
 
