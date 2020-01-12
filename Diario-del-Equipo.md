@@ -31,6 +31,7 @@
 * Garrido Jimenenéz, Guillermo
 * Varela Amaya, Juan Manuel
 * José Ángel Galindo Duarte
+
 ###Conclusiones
 
 ## Reunión antes del M1 
@@ -42,6 +43,7 @@
 * González Ruiz, Joaquín
 * Varela Amaya, Juan Manuel
 * Volante González, José Manuel
+
 ###Conclusiones
 
 ## Reunión antes del M2
@@ -53,6 +55,7 @@
 * González Ruiz, Joaquín
 * Varela Amaya, Juan Manuel
 * Volante González, José Manuel
+
 ###Conclusiones
 
 ## Reunión antes del M3
@@ -64,6 +67,7 @@
 * González Ruiz, Joaquín
 * Varela Amaya, Juan Manuel
 * Volante González, José Manuel
+
 ###Conclusiones
 
 ## Reunión virtual día 
