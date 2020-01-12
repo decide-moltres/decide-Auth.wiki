@@ -16,6 +16,14 @@
 
 # Resumen de total de reuniones empleadas en el equipo
 
+   * Total de reuniones: 8
+   * Total de reuniones presenciales: 3
+   * Total de reuniones virtuales: 5
+   * Total de tiempo empleado en reuniones presenciales: 6
+   * Total de tiempo empleado en reuniones virtuales: 15
+
+# Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
+
 ## Tutoria jueves 17 de octubre de 2019 13:00
 
 ## Reunión antes del M1
@@ -23,7 +31,4 @@
 ## Reunión antes del M2
 
 ## Reunión antes del M3
-
-# Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-
 
