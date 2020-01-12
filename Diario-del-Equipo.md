@@ -27,6 +27,10 @@
 ## Tutoria jueves 
 ### Día
 17 de octubre 
+### Hora
+13:00
+### Lugar
+E0.40B
 ### Participantes
 * Garrido Jimenenéz, Guillermo
 * Varela Amaya, Juan Manuel
