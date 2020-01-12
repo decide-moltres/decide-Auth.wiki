@@ -24,7 +24,7 @@
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 
-## Tutoria jueves 
+## Tutoria
 ### Día
 17 de octubre 
 ### Hora
