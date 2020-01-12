@@ -36,9 +36,9 @@
 * Varela Amaya, Juan Manuel
 * Volante González, José Manuel
 
-## Reunión antes del M2 17 de diciembre
+## Reunión antes del M2
 ### Día 
-18 de octubre 
+17 de diciembre
 ### Participantes
 * Barranco Castro, Alejandro (Project Manager)
 * Garrido Jimenenéz, Guillermo
@@ -48,7 +48,7 @@
 
 ## Reunión antes del M3
 ### Día 
-18 de octubre 
+10 de diciembre
 ### Participantes
 * Barranco Castro, Alejandro (Project Manager)
 * Garrido Jimenenéz, Guillermo
