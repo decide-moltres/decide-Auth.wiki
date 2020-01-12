@@ -92,7 +92,7 @@ El proyecto está casí acabado, se terminará durante el fin de semana.
 
 ## Reunión virtual día 
 ### Día 
-26 de diciembre
+30 de diciembre
 ### Hora
 11:00
 ### Lugar
@@ -107,7 +107,7 @@ Canal Discord
 
 ## Reunión virtual día 
 ### Día 
-29 de diciembre
+2 de enero
 ### Hora
 11:30
 ### Lugar
@@ -122,7 +122,7 @@ Canal Discord
 
 ## Reunión virtual día 
 ### Día 
-2 de enero
+5 de enero
 ### Hora
 10:30
 ### Lugar
