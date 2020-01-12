@@ -2,3 +2,5 @@
 Durante este el curso Evolución y Gestión de la configuración hemos aprendido a 
 
 ## Propuestas
+Se ha llegado a la conclusión interna, que las jornadas ocupan demasiado tiempo y que resta muy poco para realizar el proyecto. Además, dado que el grupo tenía un total desconocimiento sobre el framework Django, su curva de aprendizaje ha sido muy larga, lo que retrasó aún más el desarrollo del proyecto. Por lo tanto, se recomienda realizar las jornadas en un curso anterior, ya que las jornadas ayudan a conocer a más compañeros y éso puede resultar más de ayuda en cursos anteriores.
+
