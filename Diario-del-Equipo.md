@@ -92,11 +92,11 @@ El proyecto está casí acabado, se terminará durante el fin de semana.
 
 ## Reunión virtual día 
 ### Día 
-10 de diciembre
+26 de diciembre
 ### Hora
 12:30
 ### Lugar
-Crai Antonio de Ulloa, Sala 21
+Canal Discord
 ### Participantes
 * Barranco Castro, Alejandro (Project Manager)
 * Garrido Jimenenéz, Guillermo
@@ -104,13 +104,14 @@ Crai Antonio de Ulloa, Sala 21
 * Varela Amaya, Juan Manuel
 * Volante González, José Manuel
 ### Conclusiones
+
 ## Reunión virtual día 
 ### Día 
-10 de diciembre
+29 de diciembre
 ### Hora
 12:30
 ### Lugar
-Crai Antonio de Ulloa, Sala 21
+Canal Discord
 ### Participantes
 * Barranco Castro, Alejandro (Project Manager)
 * Garrido Jimenenéz, Guillermo
@@ -118,13 +119,14 @@ Crai Antonio de Ulloa, Sala 21
 * Varela Amaya, Juan Manuel
 * Volante González, José Manuel
 ### Conclusiones
+
 ## Reunión virtual día 
 ### Día 
-10 de diciembre
+2 de enero
 ### Hora
 12:30
 ### Lugar
-Crai Antonio de Ulloa, Sala 21
+Canal Discord
 ### Participantes
 * Barranco Castro, Alejandro (Project Manager)
 * Garrido Jimenenéz, Guillermo
@@ -132,13 +134,14 @@ Crai Antonio de Ulloa, Sala 21
 * Varela Amaya, Juan Manuel
 * Volante González, José Manuel
 ### Conclusiones
+
 ## Reunión virtual día 
 ### Día 
-10 de diciembre
+11 de enero
 ### Hora
 12:30
 ### Lugar
-Crai Antonio de Ulloa, Sala 21
+Canal Discord
 ### Participantes
 * Barranco Castro, Alejandro (Project Manager)
 * Garrido Jimenenéz, Guillermo
@@ -146,13 +149,14 @@ Crai Antonio de Ulloa, Sala 21
 * Varela Amaya, Juan Manuel
 * Volante González, José Manuel
 ### Conclusiones
+
 ## Reunión virtual día 
 ### Día 
-10 de diciembre
+12 de enero
 ### Hora
 12:30
 ### Lugar
-Crai Antonio de Ulloa, Sala 21
+Canal Discord
 ### Participantes
 * Barranco Castro, Alejandro (Project Manager)
 * Garrido Jimenenéz, Guillermo
