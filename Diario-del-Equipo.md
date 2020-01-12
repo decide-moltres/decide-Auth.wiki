@@ -41,6 +41,10 @@ E0.40B
 ## Reunión antes del M1 
 ### Día 
 18 de octubre 
+### Hora
+13:00
+### Lugar
+E0.40B
 ### Participantes
 * Barranco Castro, Alejandro (Project Manager)
 * Garrido Jimenenéz, Guillermo
@@ -53,6 +57,10 @@ E0.40B
 ## Reunión antes del M2
 ### Día 
 17 de diciembre
+### Hora
+13:00
+### Lugar
+E0.40B
 ### Participantes
 * Barranco Castro, Alejandro (Project Manager)
 * Garrido Jimenenéz, Guillermo
@@ -65,6 +73,10 @@ E0.40B
 ## Reunión antes del M3
 ### Día 
 10 de diciembre
+### Hora
+13:00
+### Lugar
+E0.40B
 ### Participantes
 * Barranco Castro, Alejandro (Project Manager)
 * Garrido Jimenenéz, Guillermo
