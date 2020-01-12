@@ -1,5 +1,5 @@
 ## Conclusiones
-Durante este el curso Evolución y Gestión de la configuración hemos aprendido buenas prácticas de Git, como trabajar sobre branches, realizar buenas issues, buenos commits, etc.
+Durante el curso Evolución y Gestión de la configuración hemos aprendido buenas prácticas de Git, como trabajar sobre branches, realizar buenas issues, buenos commits, etc.
 Es más, se ha aprendido a trabajar conjuntamente con muchos módulos, con lo que nos hemos visto casi obligados a realizar una buena gestión y comunicación con los demás.
 
 ## Propuestas
