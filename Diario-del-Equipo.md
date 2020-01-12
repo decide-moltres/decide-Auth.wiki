@@ -104,6 +104,7 @@ Canal Discord
 * Varela Amaya, Juan Manuel
 * Volante González, José Manuel
 ### Conclusiones
+Se implementa la funcionalidad de autentificación de las redes sociales.
 
 ## Reunión virtual día 
 ### Día 
@@ -119,6 +120,7 @@ Canal Discord
 * Varela Amaya, Juan Manuel
 * Volante González, José Manuel
 ### Conclusiones
+Se implementan más redes sociales.
 
 ## Reunión virtual día 
 ### Día 
@@ -134,6 +136,7 @@ Canal Discord
 * Varela Amaya, Juan Manuel
 * Volante González, José Manuel
 ### Conclusiones
+Se implementan las funciones de registro mediante un formulario de Django.
 
 ## Reunión virtual día 
 ### Día 
@@ -149,6 +152,7 @@ Canal Discord
 * Varela Amaya, Juan Manuel
 * Volante González, José Manuel
 ### Conclusiones
+Se implementan funciones de traducción y se implementan cambios en el CSS mediante Bootstrap.
 
 ## Reunión virtual día 
 ### Día 
@@ -164,3 +168,4 @@ Canal Discord
 * Varela Amaya, Juan Manuel
 * Volante González, José Manuel
 ### Conclusiones
+Se termina de implementar las funciones de traducción.
