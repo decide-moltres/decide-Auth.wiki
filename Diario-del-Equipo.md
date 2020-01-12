@@ -42,9 +42,9 @@ E0.40B
 ### Día 
 18 de octubre 
 ### Hora
-13:00
+12:30
 ### Lugar
-E0.40B
+Crai Antonio de Ulloa, Sala 21
 ### Participantes
 * Barranco Castro, Alejandro (Project Manager)
 * Garrido Jimenenéz, Guillermo
@@ -58,9 +58,9 @@ E0.40B
 ### Día 
 17 de diciembre
 ### Hora
-13:00
+12:30
 ### Lugar
-E0.40B
+Crai Antonio de Ulloa, Sala 21
 ### Participantes
 * Barranco Castro, Alejandro (Project Manager)
 * Garrido Jimenenéz, Guillermo
@@ -74,9 +74,9 @@ E0.40B
 ### Día 
 10 de diciembre
 ### Hora
-13:00
+12:30
 ### Lugar
-E0.40B
+Crai Antonio de Ulloa, Sala 21
 ### Participantes
 * Barranco Castro, Alejandro (Project Manager)
 * Garrido Jimenenéz, Guillermo
