@@ -37,6 +37,7 @@ E0.40B
 * José Ángel Galindo Duarte
 
 ### Conclusiones
+Se arreglan los problemas de implementación de django y se comunica al alumno que no es necesario desplegar en docker.
 
 ## Reunión antes del M1 
 ### Día 
