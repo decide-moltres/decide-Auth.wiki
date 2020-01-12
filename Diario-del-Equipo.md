@@ -91,12 +91,72 @@ Crai Antonio de Ulloa, Sala 21
 El proyecto está casí acabado, se terminará durante el fin de semana.
 
 ## Reunión virtual día 
-
-
+### Día 
+10 de diciembre
+### Hora
+12:30
+### Lugar
+Crai Antonio de Ulloa, Sala 21
+### Participantes
+* Barranco Castro, Alejandro (Project Manager)
+* Garrido Jimenenéz, Guillermo
+* González Ruiz, Joaquín
+* Varela Amaya, Juan Manuel
+* Volante González, José Manuel
+### Conclusiones
 ## Reunión virtual día 
-
+### Día 
+10 de diciembre
+### Hora
+12:30
+### Lugar
+Crai Antonio de Ulloa, Sala 21
+### Participantes
+* Barranco Castro, Alejandro (Project Manager)
+* Garrido Jimenenéz, Guillermo
+* González Ruiz, Joaquín
+* Varela Amaya, Juan Manuel
+* Volante González, José Manuel
+### Conclusiones
 ## Reunión virtual día 
-
+### Día 
+10 de diciembre
+### Hora
+12:30
+### Lugar
+Crai Antonio de Ulloa, Sala 21
+### Participantes
+* Barranco Castro, Alejandro (Project Manager)
+* Garrido Jimenenéz, Guillermo
+* González Ruiz, Joaquín
+* Varela Amaya, Juan Manuel
+* Volante González, José Manuel
+### Conclusiones
 ## Reunión virtual día 
-
+### Día 
+10 de diciembre
+### Hora
+12:30
+### Lugar
+Crai Antonio de Ulloa, Sala 21
+### Participantes
+* Barranco Castro, Alejandro (Project Manager)
+* Garrido Jimenenéz, Guillermo
+* González Ruiz, Joaquín
+* Varela Amaya, Juan Manuel
+* Volante González, José Manuel
+### Conclusiones
 ## Reunión virtual día 
+### Día 
+10 de diciembre
+### Hora
+12:30
+### Lugar
+Crai Antonio de Ulloa, Sala 21
+### Participantes
+* Barranco Castro, Alejandro (Project Manager)
+* Garrido Jimenenéz, Guillermo
+* González Ruiz, Joaquín
+* Varela Amaya, Juan Manuel
+* Volante González, José Manuel
+### Conclusiones
