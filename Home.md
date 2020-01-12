@@ -16,14 +16,13 @@
 
 ## Enlaces de interés:
 
-    Codacy: https://app.codacy.com/gh/decide-moltres/decide-Auth/dashboard?bid=15776345
+[Codacy](https://app.codacy.com/gh/decide-moltres/decide-Auth/dashboard?bid=15776345)
 
-    Repositorio de código: https://github.com/decide-moltres/decide-Auth
+[Repositorio de código](https://github.com/decide-moltres/decide-Auth)
 
-    sistema desplegado : https://authmoltres.herokuapp.com/authentication/
+[Sistema desplegado](https://authmoltres.herokuapp.com/authentication/)  
+(Por limitaciones de las APIS, el login con redes sociales solo funciona en una URL al mismo tiempo, así que solo funcionan en el sistema  desplegado con el resto de módulos más abajo.)
 
-    (Por limitaciones de las APIS, el login con redes sociales solo funciona en una URL al mismo tiempo, así que solo funcionan en el sistema  desplegado con el resto de módulos más abajo.)
+[Repositorio compartido con el resto de módulos](https://github.com/decide-moltres/decide)
 
-    Repositorio compartido con el resto de módulos: https://github.com/decide-moltres/decide
-
-    Sistema desplegado con el resto de módulos: https://egc-decide-moltres.herokuapp.com/authentication/
+[Sistema desplegado con el resto de módulos](https://egc-decide-moltres.herokuapp.com/authentication/).
